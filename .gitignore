@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local env files (never commit secrets)
+.env
+.env*.local
+!.env.example
+
+# os & editor
+.DS_Store
+Thumbs.db
+
+# dev frame watcher status
+.frames-status.json

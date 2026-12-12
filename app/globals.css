@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Core palette (RGB triplets for Tailwind alpha modifiers) */
+  --color-bg: 18 22 33;
+  --color-fg: 244 246 250;
+  --color-accent: 80 142 242;
+  --color-accent-light: 120 171 248;
+  --color-accent-dark: 51 106 214;
+  --color-surface: 24 30 45;
+  --color-surface-elevated: 33 41 60;
+  --color-border-subtle: rgb(var(--color-fg) / 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-fg));
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-fg));
+  margin: 0;
+  padding: 0;
+  overflow-x: clip; /* clip prevents horizontal scrollbar without breaking position: sticky */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgb(var(--color-accent) / 0.35);
+  color: #ffffff;
+}
+
+/* Discreet custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-bg));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-accent) / 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-accent) / 0.6);
+}
+
+/* Subtle dot/grain texture overlay */
+.bg-grain {
+  background-image: radial-gradient(rgb(var(--color-accent) / 0.06) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism panels */
+.glass-panel {
+  background: rgb(var(--color-bg) / 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.glass-panel-glow {
+  background: rgb(var(--color-bg) / 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgb(var(--color-accent) / 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), 0 0 20px 0 rgb(var(--color-accent) / 0.15);
+}
+
+/* Accent text glow */
+.text-glow {
+  text-shadow: 0 0 24px rgb(var(--color-accent) / 0.4);
+}
