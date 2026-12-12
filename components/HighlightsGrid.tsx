@@ -16,9 +16,6 @@ export const HighlightsGrid: React.FC = () => {
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-20">
-          <span className="text-xs font-mono tracking-[0.3em] uppercase text-accent mb-3">
-            {highlights.eyebrow}
-          </span>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-light text-foreground/95 tracking-tight mb-6">
             {highlights.title}
           </h2>

@@ -16,9 +16,6 @@ export const ShowcaseSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Column: Narrative & Stats */}
           <div>
-            <span className="text-xs font-mono tracking-[0.3em] uppercase text-accent mb-3 block">
-              {showcase.eyebrow}
-            </span>
             <h2 className="font-serif text-4xl sm:text-5xl font-light text-foreground/95 tracking-tight leading-tight mb-8">
               {showcase.title}
             </h2>
@@ -60,7 +57,6 @@ export const ShowcaseSection: React.FC = () => {
                   <span className="text-xs font-mono uppercase tracking-[0.2em] text-accent">
                     {card.badge}
                   </span>
-                  <span className="text-xs font-mono text-foreground/40">{card.meta}</span>
                 </div>
                 <h3 className="font-serif text-2xl font-light text-foreground/95 mb-2">
                   {card.title}

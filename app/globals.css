@@ -4,13 +4,13 @@
 
 :root {
   /* Core palette (RGB triplets for Tailwind alpha modifiers) */
-  --color-bg: 18 22 33;
-  --color-fg: 244 246 250;
-  --color-accent: 80 142 242;
-  --color-accent-light: 120 171 248;
-  --color-accent-dark: 51 106 214;
-  --color-surface: 24 30 45;
-  --color-surface-elevated: 33 41 60;
+  --color-bg: 230 220 200;
+  --color-fg: 35 32 30;
+  --color-accent: 184 90 58;
+  --color-accent-light: 212 130 37;
+  --color-accent-dark: 122 46 36;
+  --color-surface: 245 239 230;
+  --color-surface-elevated: 239 230 216;
   --color-border-subtle: rgb(var(--color-fg) / 0.12);
 }
 

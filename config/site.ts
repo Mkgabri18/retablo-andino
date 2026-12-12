@@ -44,17 +44,17 @@ export interface StatItem {
 
 export const siteConfig = {
   brand: {
-    name: "BRAND NAME",
-    spacedName: "B R A N D",
-    monogram: "B",
+    name: "retablo andino",
+    spacedName: "R E T A B L O   A N D I N O",
+    monogram: "R",
     subtitle: "City, Country • Edition",
     tagline: "Interactive Scrollytelling Studio",
-    copyrightHolder: "BRAND NAME",
+    copyrightHolder: "retablo andino",
   },
 
   seo: {
     lang: "en",
-    title: "Brand Name | Interactive Scrollytelling Experience",
+    title: "retablo andino | Interactive Scrollytelling Experience",
     description:
       "A white-label, scroll-driven visual experience built with Next.js static export, HTML5 Canvas, and Framer Motion.",
     keywords: [
@@ -64,9 +64,9 @@ export const siteConfig = {
       "GitHub Pages",
       "Visual Narrative",
     ],
-    author: "Brand Name",
+    author: "retablo andino",
     openGraph: {
-      title: "Brand Name | Interactive Scrollytelling",
+      title: "retablo andino | Interactive Scrollytelling",
       description:
         "Explore a high-performance 60fps scroll-linked canvas sequence and modular editorial sections.",
       locale: "en_US",
@@ -74,8 +74,8 @@ export const siteConfig = {
   },
 
   theme: {
-    themeColor: "#121621",
-    canvasBackground: "#121621",
+    themeColor: "#e6dcc8",
+    canvasBackground: "#e6dcc8",
     googleFontsUrl:
       "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap",
   },
@@ -122,7 +122,7 @@ export const siteConfig = {
     badge: "FEATURED INTERACTIVE EXPERIENCE",
     secondaryBadge: "SCROLL-DRIVEN EDITION",
     eyebrow: "CITY, COUNTRY • VISUAL STORY",
-    headline: "BRAND NAME",
+    headline: "retablo andino",
     description:
       "Replace this placeholder copy with your brand narrative. This standalone hero section can be toggled on or off in config/site.ts.",
     primaryCta: {
@@ -151,11 +151,11 @@ export const siteConfig = {
 
   scrollCanvas: {
     sectionId: "journey",
-    totalFrames: 30,
+    totalFrames: 300,
     readyThreshold: 12,
     concurrentDownloadLimit: 8,
     frameDirectory: "/frames",
-    framePrefix: "frame_",
+    framePrefix: "retablo_andino_",
     frameExtension: "webp",
     framePadLength: 4,
     scrollHeightVh: 500,
@@ -164,7 +164,7 @@ export const siteConfig = {
     metricLabel: "ACTIVE STAGE",
     overlayHero: {
       badge: "WHITE-LABEL TEMPLATE • SCROLL ENGINE",
-      headline: "BRAND NAME",
+      headline: "retablo andino",
       description:
         "An immersive scroll-driven canvas sequence ready to be customized with your own video frames, palette, and story.",
       scrollCtaDesktop: "SCROLL DOWN TO EXPLORE THE SEQUENCE",

@@ -296,8 +296,6 @@ export const Trees: React.FC<IconProps> = ({ className = "w-4 h-4", ...props }) 
     className={className}
     {...props}
   >
-    <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" />
-    <path d="M7 16v6" />
     <path d="M13 19v3" />
     <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7l-2.6-3.4a1 1 0 0 0-1.6 0L10.2 7.3a1 1 0 0 0 .8 1.7H11l-3 3.3a1 1 0 0 0 .7 1.7H9l-3 3.3a1 1 0 0 0 .7 1.7H12" />
   </svg>
